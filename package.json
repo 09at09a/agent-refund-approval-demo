@@ -1,0 +1,10 @@
+{
+  "name": "refund-workflow-demo",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/refund-workflow.test.mjs"
+  }
+}
